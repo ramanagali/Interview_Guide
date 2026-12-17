@@ -67,6 +67,7 @@ https://www.whizlabs.com/blog/wp-content/uploads/2019/12/Ansible_vs_Terraform.pn
 **Kubernetes K8S Interview Questions**<br/>
 * https://medium.com/devops-mojo/kubernetes-architecture-overview-introduction-to-k8s-architecture-and-understanding-k8s-cluster-components-90e11eb34ccd<br/>
 * https://www.guru99.com/kubernetes-interview-questions-answers.html<br/>
+* https://github.com/mrZedov/mentaro-interview-questions/blob/main/kubernetes/README.md<br/>
 
 **Kubernetes K8S Cheatsheet**<br/>
 https://gist.github.com/pydevops/0efd399befd960b5eb18d40adb68ef83<br/>
@@ -101,6 +102,7 @@ https://github.com/nicolaka/netshoot
 * https://design.jboss.org/redhatdeveloper/marketing/docker_cheatsheet/cheatsheet/images/docker_cheatsheet_r3v2.pdf<br/>
 * https://dzone.com/articles/top-docker-commands-itsyndicate<br/>
 * https://www.bmc.com/blogs/docker-security-best-practices/#<br/>
+* https://github.com/mrZedov/mentaro-interview-questions/blob/main/docker/README.md<br/>
 
 **Complete Docker Handbook**<br/>
 https://www.freecodecamp.org/news/the-docker-handbook/
