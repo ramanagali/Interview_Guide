@@ -259,6 +259,7 @@ https://aws.amazon.com/blogs/devops/building-end-to-end-aws-devsecops-ci-cd-pipe
 
 ## Behavrioural Interview Questions
 https://www.thebalancecareers.com/top-behavioral-interview-questions-2059618
+* https://offerwoo.com/en/blog/final-round-ai-vs-lockedin-vs-offerwoo-2026/<br/>
 
 ## Cultural fit Interview Questions
 https://advice.hosco.com/en/7-interview-questions-that-assess-cultural-fit-and-how-to-answer-them/
